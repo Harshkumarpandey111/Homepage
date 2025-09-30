@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name | Student Developer Portfolio</title>
+    <link rel="stylesheet" href="Homepage.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">LPU <span class="highlight">Student</span></div>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <h1>Aspiring Tech Innovator & Future Developer</h1>
+            <p>I turn complex problems into elegant, user-friendly solutions using **HTML, CSS, and JavaScript**.</p>
+            <button id="cta-button">Explore My Skills 🚀</button>
+        </section>
+
+        <section id="about" class="content-section">
+            <h2>👋 About Me</h2>
+            <p class="intro-text">A brief introduction to your academic focus, passion for coding, and unique perspective. **Show your personality!**</p>
+            
+            <div class="accordion-container">
+                <div class="accordion-item">
+                    <button class="accordion-header">My Learning Philosophy</button>
+                    <div class="accordion-content">
+                        <p>I believe in a hands-on approach: **"Learning by doing."** Every new concept is immediately applied to a mini-project to ensure deep understanding.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">Future Goals</button>
+                    <div class="accordion-content">
+                        <p>I aim to specialize in scalable full-stack development, with a focus on web performance and accessibility, and contribute to open-source projects.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="content-section">
+            <h2>🛠 Core Skills</h2>
+            
+            <div class="skills-grid">
+                <div class="skill-card">HTML5 <span>Semantic Markup, SEO</span></div>
+                <div class="skill-card">CSS3 <span>Flexbox, Grid, Responsiveness</span></div>
+                <div class="skill-card">JavaScript <span>DOM Manipulation, ES6+</span></div>
+                <div class="skill-card">TypeScript <span>Type Safety, Scalable Code</span></div>
+                <div class="skill-card">Angular <span>Component Architecture, CLI</span></div>
+                <div class="skill-card">Ionic <span>Cross-Platform Mobile Apps</span></div>
+            </div>
+
+            <h3 class="subsection-header">Skill Proficiency (Animated Bars)</h3>
+            <div class="progress-bar-container">
+                <div class="bar-label">HTML/CSS (95%)</div>
+                <div class="progress-bar">
+                    <div class="progress-fill htmlcss-fill"></div>
+                </div>
+                <div class="bar-label">JavaScript/TypeScript (85%)</div>
+                <div class="progress-bar">
+                    <div class="progress-fill jsts-fill"></div>
+                </div>
+                <div class="bar-label">Angular/Ionic (75%)</div>
+                <div class="progress-bar">
+                    <div class="progress-fill angularionic-fill"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="content-section">
+            <h2>🚀 Featured Project</h2>
+            <article class="project-card flex-project-layout">
+                <div class="project-details">
+                    <h3>Cross-Platform Mobile App (Angular/Ionic Showcase)</h3>
+                    <p>A mobile application built using **Ionic** and **Angular** to manage tasks, demonstrating strong component architecture, routing, and mobile styling.</p>
+                    <a href="#" target="_blank" class="project-link">View Live Demo &rarr;</a>
+                </div>
+                <div class="project-image-placeholder">
+                    <span>[Project Screenshot Here]</span>
+                </div>
+            </article>
+        </section>
+
+        <section id="contact" class="content-section">
+            <h2>📧 Get In Touch</h2>
+            <form id="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+            <p id="form-message" class="hidden-message"></p>
+        </section>
+    </main>
+    
+    <section id="marquee-section">
+        <div class="marquee-content">
+            <span>| HTML5 | CSS3 | JavaScript ES6+ | TypeScript | Angular | Ionic | Flexbox | CSS Grid | Git |</span>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; <span id="current-year"></span> Your Name. Built with passion and clean code.</p>
+    </footer>
+
+    <script src="Homepage.js"></script>
+</body>
+</html>
